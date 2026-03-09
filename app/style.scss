@@ -1,0 +1,46 @@
+.common-container {
+    /* Phone (default) */
+  
+    padding-left: 20px;
+    padding-right: 20px;
+  
+  
+    /* Tablet */
+    @media (min-width: 640px) {
+    
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+  
+    /* PC/Desktop */
+    @media (min-width: 1024px) {
+    
+      padding-left: 100px;
+      padding-right: 100px;
+    }
+  }
+  
+  
+  .common-heading {
+    /* Phone (default) */
+    font-size: 2.25rem; /* text-4xl */
+    font-weight: 700; /* font-bold */
+    text-align: center;
+    margin-bottom: 0.75rem; /* mb-3 */
+    line-height: 1.25; /* leading-tight */
+    padding-left: 1rem; /* px-4 */
+    padding-right: 1rem;
+  
+    /* Tablet */
+    @media (min-width: 640px) {
+      font-size: 3rem; /* text-5xl */
+      margin-bottom: 1rem; /* mb-4 */
+    }
+  
+    /* PC/Desktop */
+    @media (min-width: 768px) {
+      font-size: 4.75rem; /* text-6xl */
+    }
+  }
+  
+  .common-heading2{}

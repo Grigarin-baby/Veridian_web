@@ -1,0 +1,139 @@
+.services-section {
+  padding: 80px 0;
+
+  .service-card {
+    position: relative;
+    height: 280px; // Reduced from 320px for better mobile experience
+    border-radius: 15px;
+    background: white;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+
+    // Responsive height adjustments
+    @media (max-width: 768px) {
+      height: 260px; // Even smaller on tablets
+    }
+
+    @media (max-width: 480px) {
+      height: 240px; // Smallest on mobile phones
+    }
+
+    &:hover {
+      transform: translateY(-5px);
+    }
+
+    .card-content {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      padding: 1.5rem; // Reduced from 2rem for better mobile spacing
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      transition: color 0.3s ease;
+
+      @media (max-width: 768px) {
+        padding: 1.25rem;
+      }
+
+      @media (max-width: 480px) {
+        padding: 1rem;
+      }
+    }
+
+    .icon-wrapper {
+      margin-bottom: 1.25rem; // Reduced from 1.5rem
+      color: #2563eb;
+      transition: color 0.3s ease;
+      
+      svg {
+        transition: transform 0.3s ease;
+        width: 2.5rem; // Smaller icons on mobile
+        height: 2.5rem;
+
+        @media (max-width: 768px) {
+          width: 2.25rem;
+          height: 2.25rem;
+        }
+
+        @media (max-width: 480px) {
+          width: 2rem;
+          height: 2rem;
+        }
+      }
+    }
+
+    .title {
+      font-size: 1.25rem; // Reduced from 1.5rem
+      font-weight: 600;
+      margin-bottom: 0.75rem; // Reduced from 1rem
+      color: #333;
+      transition: color 0.3s ease;
+
+      @media (max-width: 768px) {
+        font-size: 1.125rem;
+      }
+
+      @media (max-width: 480px) {
+        font-size: 1rem;
+      }
+    }
+
+    .description {
+      font-size: 0.875rem; // Reduced from 1rem
+      line-height: 1.5;
+      color: #666;
+      margin: 0;
+      transition: color 0.3s ease;
+
+      @media (max-width: 768px) {
+        font-size: 0.8125rem;
+      }
+
+      @media (max-width: 480px) {
+        font-size: 0.75rem;
+        line-height: 1.4;
+      }
+    }
+
+    .hover-effect {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(
+        circle at var(--mouse-x) var(--mouse-y),
+        rgba(30, 105, 212, 0.8) 0%,
+        transparent 100%
+      );
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      z-index: 1;
+    }
+
+    &:hover {
+      .hover-effect {
+        opacity: 1;
+      }
+
+      .card-content {
+        .icon-wrapper {
+          color: white;
+          
+          svg {
+            transform: scale(1.1);
+          }
+        }
+        
+        .title, .description {
+          color: white;
+        }
+      }
+    }
+  }
+} 
